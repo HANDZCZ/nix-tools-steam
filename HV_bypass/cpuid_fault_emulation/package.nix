@@ -10,7 +10,9 @@
   ...
 }:
 
-stdenv.mkDerivation (finalAttrs: {
+let
+  KERNEL_DIR = "${kernel.dev}/lib/modules/${kernel.modDirVersion}";
+in stdenv.mkDerivation (finalAttrs: {
   pname = "cpuid_fault_emulation";
   version = "2026-07-16";
 
@@ -37,17 +39,12 @@ stdenv.mkDerivation (finalAttrs: {
 
   makeFlags = kernelModuleMakeFlags ++ [
     "KERNELRELEASE=${kernel.modDirVersion}"
-    "KERNEL_DIR=${kernel.dev}/lib/modules/${kernel.modDirVersion}/build"
+    "KERNEL_DIR=${KERNEL_DIR}/build"
     "INSTALL_MOD_PATH=$(out)"
   ];
 
-  installPhase = ''
-    runHook preInstall
-
-    install -D cpuid_fault_emulation.ko -t $out/lib/modules/${kernel.modDirVersion}/misc/
-
-    runHook postInstall
-  '';
+  installTargets = [ "modules_install" ];
+  installFlags = [ "-C" "${KERNEL_DIR}/build" "M=$(PWD)" ];
 
   meta = {
     description = "CPUID Fault Emulation kernel module";
