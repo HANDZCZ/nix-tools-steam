@@ -51,11 +51,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1784619300,
-        "narHash": "sha256-HHcadH6fIPPMeggUmN1+mHMvafMXzsrjYkQ8kwBV7Rg=",
+        "lastModified": 1796764172,
+        "narHash": "sha256-RTrXgoPvZjB0Oz8WtZvWO+b4OxTRYhyM7FHvm6BqLHk=",
         "owner": "HANDZCZ",
         "repo": "umip-kmod",
-        "rev": "1661a05562fc3a24cda66ab30256baffb5b0f173",
+        "rev": "0571a963cbf44eb9a4246ef5386e4cd293a80ec7",
         "type": "github"
       },
       "original": {
