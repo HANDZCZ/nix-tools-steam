@@ -13,16 +13,16 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "SamRewritten";
-  version = "1.6.5";
+  version = "1.6.8";
 
   src = fetchFromGitHub {
     owner = "PaulCombal";
     repo = "SamRewritten";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-DtcvAaON2qfeexj2lJaRFx1bromXoS9a9XbyKND98y0=";
+    hash = "sha256-XL6HMGNmVj0izf+sulVQy7C5TxMGAcfpFnlGMuEFtao=";
   };
 
-  cargoHash = "sha256-D8wefWRSbWoohDqB8CdugdLxDGlY+uccS+j+c/9jkjw=";
+  cargoHash = "sha256-RQXfSv1oSMmUxntk6DxgAXwqj7cOqZ/T1QU4AGt6Rn8=";
 
   dontWrapGApps = true;
 
