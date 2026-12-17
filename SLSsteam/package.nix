@@ -17,8 +17,8 @@
 
 let
   branch = "main";
-  rev = "4dec48344c51c8180a23d914e5522a9ab0ed70f5";
-  hash = "sha256-lNs5Vm8eR3+10Jt4V/8J2y/InWnlqXCfnWAn0uNjOKY=";
+  rev = "dc1da3b3c252146ebec2db036516dd6aa7e287d1";
+  hash = "sha256-vZYzcPN//40cMKd78L3z2M8gEulTFQ2FuNCUHG0Quh8=";
 in stdenv.mkDerivation (finalAttrs: {
   pname = "SLSsteam";
   version = "git-${lib.sources.shortRev rev}";
